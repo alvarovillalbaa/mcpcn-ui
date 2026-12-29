@@ -67,7 +67,7 @@ binds accepted668ee23c to READY,the canonical guide,12anonymous HTTPS checks and
 [eight unchanged archives](https://github.com/alvarovillalbaa/mcpcn-ui/releases/tag/v0.1.0-server.1).
 The temporary workflow and five owned refs are retired with all source parents
 preserved. The four earlier failures remain preserved.
-The [brief audit](docs/research/2026/11-10/brief-acceptance-audit.md) records the
+The [brief audit](docs/audits/2026/11-10/brief-acceptance-audit.md) records the
 remaining real reference workflows,block server recipes,external-host,quality,
 public npm and adoption requirements.
 
@@ -489,3 +489,5 @@ live MCP-host compatibility or public npm publication.
 MCPCN never assumes that UI state is model-visible. Every workflow component publishes a security manifest describing model-visible fields, private fields, tools called, and whether the action is destructive. Applications remain responsible for authorization and server-side validation.
 
 MIT licensed.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
