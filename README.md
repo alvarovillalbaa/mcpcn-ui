@@ -4,6 +4,37 @@
 > **Project family:** [UI Libraries](https://github.com/alvarovillalbaa#ui-libraries) · **Area:** MCP Apps
 <!-- project-family:end -->
 
+**What is the host asking you to approve?** Read a proposed change, inspect its scope and see what the host would need to confirm.
+
+[Interactive example](docs/launch/index.html) · [Watch 30 seconds](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Implementation notes](examples/README.md) · [Contribute](CONTRIBUTING.md) · [License](LICENSE)
+
+[![MCPCN offline example showing correct a document](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+### Try the example
+
+Download [index.html](docs/launch/index.html) with **Download raw file** and open it locally. Select **Correct a document**, then set **Review stage** to **Inspect scope**. Scope the request to one draft and one field. Save the example as JSON to inspect the inputs and result. The film shows this standalone example. No login, installation or API key is required.
+
+A small HTML model of review states. No React runtime, MCP session, data access or external action is involved.
+
+### Get started
+
+Use Node 24 in an existing React 19.2 TypeScript project. This single command installs the matched release archives. See the release section for optional source copying and host configuration.
+
+```sh
+npm install --ignore-scripts --save-exact --no-audit --no-fund \
+  https://github.com/alvarovillalbaa/mcpcn-ui/releases/download/v0.1.0-keyboard.1/mcpcn-core-0.1.0.tgz \
+  https://github.com/alvarovillalbaa/mcpcn-ui/releases/download/v0.1.0-keyboard.1/mcpcn-schemas-0.1.0.tgz \
+  https://github.com/alvarovillalbaa/mcpcn-ui/releases/download/v0.1.0-keyboard.1/mcpcn-runtime-0.1.0.tgz \
+  https://github.com/alvarovillalbaa/mcpcn-ui/releases/download/v0.1.0-keyboard.1/mcpcn-react-0.1.0.tgz \
+  https://github.com/alvarovillalbaa/mcpcn-ui/releases/download/v0.1.0-keyboard.1/mcpcn-themes-0.1.0.tgz \
+  https://github.com/alvarovillalbaa/mcpcn-ui/releases/download/v0.1.0-keyboard.1/mcpcn-registry-0.1.0.tgz \
+  https://github.com/alvarovillalbaa/mcpcn-ui/releases/download/v0.1.0-keyboard.1/mcpcn-0.1.0.tgz \
+  https://github.com/alvarovillalbaa/mcpcn-ui/releases/download/v0.1.0-keyboard.1/mcpcn-server-0.1.0.tgz \
+  zod@4.4.3 @modelcontextprotocol/ext-apps@1.7.5 @modelcontextprotocol/sdk@1.30.0
+```
+
+## Project reference
+
 Last updated: 2026-11-10
 
 **MCP Component Network** is a React UI library for human-controlled agent workflows inside MCP Apps.
